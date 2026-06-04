@@ -22,9 +22,9 @@ if st.button("KLIK DI SINI DONG! 🚀"):
     # Pesan lucu yang muncul setelah diklik
     st.error("WAH ⚠️ DETEKSI BERHASIL!")
     st.header("Kamu ketahuan ya lagi santai-sandaran ya! 😂")
-    st.subheader("Ayo balik kerjakan kerjaanya ya, jangan main HP mulu! Hahaha 🤪")
+    st.subheader("Ayo balik kerjakan kerjaannya ya, jangan main HP mulu! Hahaha 🤪")
     
-    # Gambar kucing super imut dan anti-gagal
-    st.image("https://unsplash.com", caption="Ekspresi kamu pas buka link ini")
+    # Menampilkan emoji raksasa pengganti gambar
+    st.write("# 😴💤🛏️")
 
 
