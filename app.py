@@ -20,9 +20,9 @@ if st.button("KLIK DI SINI DONG! 🚀"):
         time.sleep(1.5)
         
     # Pesan lucu yang muncul setelah diklik
-    st.error("⚠️ DETEKSI BERHASIL!")
+    st.error("WAH ⚠️ DETEKSI BERHASIL!")
     st.header("Kamu ketahuan lagi santai-sandaran ya! 😂")
-    st.subheader("Ayo balik kerja / belajar, jangan main HP mulu! Hahaha 🤪")
+    st.subheader("Ayo balik kerjain kerjaannya deh, jangan main HP mulu! Hahaha 🤪")
     
-    # Menampilkan GIF lucu
-    st.image("https://giphy.com", caption="Ekspresi kamu pas buka link ini")
+    # Menampilkan GIF baru yang lucu (Kucing kaget)
+    st.image("https://giphy.com", caption="Ekspresi kamu pas buka link ini") 
