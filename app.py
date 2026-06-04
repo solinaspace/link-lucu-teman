@@ -21,9 +21,10 @@ if st.button("KLIK DI SINI DONG! 🚀"):
         
     # Pesan lucu yang muncul setelah diklik
     st.error("WAH ⚠️ DETEKSI BERHASIL!")
-    st.header("Kamu ketahuan lagi santai-sandaran ya! 😂")
-    st.subheader("Ayo balik kerjain kerjaannya deh, jangan main HP mulu! Hahaha 🤪")
+    st.header("Kamu ketahuan ya lagi santai-sandaran ya! 😂")
+    st.subheader("Ayo balik kerjakan kerjaanya ya, jangan main HP mulu! Hahaha 🤪")
     
-    # Menggunakan gambar kucing tidur yang super stabil
+    # Gambar kucing super imut dan anti-gagal
     st.image("https://unsplash.com", caption="Ekspresi kamu pas buka link ini")
+
 
