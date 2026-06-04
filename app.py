@@ -24,5 +24,6 @@ if st.button("KLIK DI SINI DONG! 🚀"):
     st.header("Kamu ketahuan lagi santai-sandaran ya! 😂")
     st.subheader("Ayo balik kerjain kerjaannya deh, jangan main HP mulu! Hahaha 🤪")
     
-    # Menampilkan GIF baru yang lucu (Kucing kaget)
-    st.image("https://giphy.com", caption="Ekspresi kamu pas buka link ini") 
+    # Menggunakan gambar kucing tidur yang super stabil
+    st.image("https://unsplash.com", caption="Ekspresi kamu pas buka link ini")
+
